@@ -18,9 +18,9 @@ const About = () => {
                         <div className="space-y-4">
                             <h3 className="text-xl font-bold text-dark">Education</h3>
                             <div className="bg-white p-4 rounded-lg shadow-sm border border-gray-100">
-                                <h4 className="font-semibold text-dark">Bachelor of Technology</h4>
-                                <p className="text-secondary text-sm">Computer Science & Engineering</p>
-                                <p className="text-gray-400 text-sm mt-1">2023 - 2027 (Expected)</p>
+                                <h4 className="font-semibold text-dark">Bachelor of Computer Application</h4>
+                                <p className="text-secondary text-sm">Computer Application</p>
+                                <p className="text-gray-400 text-sm mt-1">2024 - 2027 (Expected)</p>
                             </div>
                         </div>
 
