@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Poppins:wght@500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-white text-secondary font-sans antialiased leading-relaxed;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-heading font-bold text-dark tracking-tight;
+  }
+}
+
+@layer components {
+  .section-padding {
+    @apply py-24 px-6 sm:px-8 lg:px-12 max-w-7xl mx-auto;
+  }
+
+  .card-base {
+    @apply bg-white rounded-2xl border border-slate-100/60 shadow-soft transition-all duration-300;
+  }
+
+  .card-hover {
+    @apply hover:shadow-card hover:-translate-y-1 hover:border-blue-200/50 hover:shadow-glow;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center px-8 py-3.5 border border-transparent text-sm font-semibold rounded-xl text-white bg-gradient-to-r from-primary to-accent hover:opacity-90 hover:shadow-lg hover:shadow-blue-500/25 active:scale-95 transition-all duration-200;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center px-8 py-3.5 border border-slate-200 text-sm font-semibold rounded-xl text-dark bg-white hover:bg-slate-50 hover:border-blue-200/50 hover:text-primary active:scale-95 transition-all duration-200;
+  }
+
+  .glass-nav {
+    @apply bg-white/80 backdrop-blur-lg border-b border-slate-100/50 supports-[backdrop-filter]:bg-white/60;
+  }
+
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-primary to-accent;
+  }
+}
